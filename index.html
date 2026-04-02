@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creación de Páginas Web</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+  color:white;
+  text-align:center;
+}
+
+.hero {
+  padding:80px 20px;
+}
+
+h1 {
+  font-size:40px;
+}
+
+button {
+  padding:15px 30px;
+  background:#22c55e;
+  border:none;
+  border-radius:12px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.section {
+  padding:40px 20px;
+}
+
+.card {
+  background:#1e293b;
+  margin:20px auto;
+  padding:20px;
+  max-width:400px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <h1>🚀 Más clientes para tu negocio</h1>
+  <p>Si no tenés página web, estás perdiendo ventas todos los días</p>
+  <button onclick="contactar()">📲 Quiero mi página web</button>
+</div>
+
+<div class="section">
+  <div class="card">
+    <h2>📈 Más visibilidad</h2>
+    <p>Aparecé en Google y conseguí clientes todos los días</p>
+  </div>
+
+  <div class="card">
+    <h2>⚡ Entrega rápida</h2>
+    <p>Tu página lista en 24–48 horas</p>
+  </div>
+
+  <div class="card">
+    <h2>💰 Precio accesible</h2>
+    <p>Sin mensualidades, pagás una vez</p>
+  </div>
+</div>
+
+<script>
+function contactar() {
+  const mensaje = encodeURIComponent("Hola! Quiero mi página web para mi negocio");
+  window.open("https://wa.me/549XXXXXXXXXX?text=" + mensaje);
+}
+</script>
+
+</body>
+</html>
